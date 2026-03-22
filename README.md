@@ -1,6 +1,6 @@
 # Ticket Master
 
-A Spring Boot REST API for searching events, managing venues, content creators, and bookings.
+A Spring Boot REST API for searching events, managing venues, content creators, and bookings built completely with Claude code.
 
 ## Running with Docker Compose (recommended)
 
